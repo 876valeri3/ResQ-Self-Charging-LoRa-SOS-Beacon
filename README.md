@@ -1,7 +1,7 @@
 # ResQ-Self-Charging-LoRa-SOS-Beacon
 
 ## Backstory
-Last year, October 28, 2025, Jamaica was hit with the historic Hurricane Melissa. The hurricane brought heavy rains, high winds and great destruction. After the hurricane, many persons were displaced and in need of help and rescue. Due to down cell service, phone lines and cellular ocmmunication was not of use. Persons in rural areas most importantly were without help for days onto weeks. If only there was a device that could help these people.....
+Last year, October 28, 2025, Jamaica was hit with the historic Hurricane Melissa. The hurricane brought heavy rains, high winds and great destruction. After the hurricane, many persons were displaced and in need of help and rescue. Due to down cell service, phone lines and cellular communication was not of use. Persons in rural areas most importantly were without help for days onto weeks. If only there was a device that could help these people.....
 
 ## The Problem 
 When a hurricane or natural disaster hits, cell towers and power can be down for days. People who are trapped or injured can't call for help and rescuers don't know who needs help or where. Rural communities are usually reached last.
@@ -47,20 +47,25 @@ When a hurricane or natural disaster hits, cell towers and power can be down for
 | From | Pin | To | Pin |
 |---|---|---|---|
 | NEO-6M | TX | ESP32 Super Mini | GPIO 2 (RX) |
-| NEO-6M | RX | ESP32 Super Mini | -- |
+| NEO-6M | RX | ESP32 Super Mini | NC |
 | NEO-6M | VCC | ESP32 Super Mini | 3V3 |
 | NEO-6M | GND | ESP32 Super Mini | GND |
 | Wio-E5 mini | TX | ESP32 Super Mini | GPIO 6 (RX) |
 | Wio-E5 mini | RX | ESP32 Super Mini | GPIO 7 (TX) |
 | Wio-E5 mini | GND | ESP32 Super Mini | GND |
 | SOS button | one leg | ESP32 Super Mini | GPIO 1  (internal pull-up) |
+| SOS button | other leg | ESP32 Super Mini | GND |
 
 ### Hub (receiver)
 
+For the prototype, the hub is a Wio-E5 mini connected to my laptop over USB-C. 
+It receives the LoRa packet and prints the SOS message, beacon ID and GPS 
+coordinates to the serial monitor. A standalone hub with its own display is 
+planned for the Finals.
+
 | From | Pin | To | Pin |
 |---|---|---|---|
-| Wio-E5 mini | TX | __________ | __ |
-| Wio-E5 mini | RX | __________ | __ |
+| Wio-E5 mini | USB-C | Laptop | USB (power + serial) |
  
 ## Custom PCB design (in progress)
  
