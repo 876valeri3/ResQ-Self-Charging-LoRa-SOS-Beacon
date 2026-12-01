@@ -82,7 +82,7 @@ For the prototype, the hub is a Wio-E5 mini connected to a laptop over USB-C. Th
 
 ## Firmware
 
-- [`firmware/sos_beacon/sos_beacon.ino`](firmware/sos_beacon/sos_beacon.ino): beacon sketch (Arduino IDE). Waits for the SOS button, reads GPS, sends `SOS,<lat>,<lon>` over LoRa, and blinks the onboard LED green (sent) or red (failed). Coordinates are rounded to 2 decimal places (about 1 km) for privacy.
+- [`ResQ - controller mcu sketch V1.ino`](firmware/ResQ%20-%20controller%20mcu%20sketch%20V1/ResQ%20-%20controller%20mcu%20sketch%20V1.ino): beacon sketch (Arduino IDE). Waits for the SOS button, reads GPS, sends `SOS,<lat>,<lon>` over LoRa, and blinks the onboard LED green (sent) or red (failed). Coordinates are rounded to 2 decimal places (about 1 km) for privacy.
 
 ## Custom PCB design (in progress)
 
