@@ -115,4 +115,4 @@ Designed in EasyEDA. Schematic: [`hardware/ResQ SOS Beacon Schematic.pdf`](hardw
 
 ## Tools used
 
-EasyEDA (schematic and PCB), Arduino IDE (firmware). Claude (Anthropic) was used to help review the schematic and board design, debug the firmware, structure this README and edit the video.
+EasyEDA (schematic and PCB), Arduino IDE (firmware). Claude (Anthropic) was used to help review the schematic and board design and edit the video.
